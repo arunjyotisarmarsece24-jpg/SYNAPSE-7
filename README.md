@@ -11,6 +11,16 @@
 
 ---
 
+## Live Quantum-Neuromorphic & Side-Channel Telemetry
+
+![SYNAPSE-7 Live Telemetry](docs/images/synapse7_live_telemetry.gif)
+
+| Day 5 Verification | Description |
+| :---: | :--- |
+| ![Day 5 TVLA and Steane DFA](day5/side_channel_dpa_and_steane_fault_injection/dpa_tvla_and_steane_dfa.png) | **1st-Order Arithmetic Masked NTT (`masked_ntt_butterfly.v`) + TVLA & Steane `[[7,1,3]]` DFA:** Drops FIPS 140-3 Welch `|t|` from `26.62` (FAIL) to `0.02` (PASS `< 4.5`) and recovers `100%` of single-qubit Pauli faults (`26/26` pytest passing). |
+
+---
+
 ## Architectural Blueprint
 
 ```
